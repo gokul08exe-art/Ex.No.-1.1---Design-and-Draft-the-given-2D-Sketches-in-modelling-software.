@@ -42,6 +42,8 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
+<img width="995" height="700" alt="image" src="https://github.com/user-attachments/assets/143e09e4-6f0a-4979-8a7c-38416a0d1105" />
+
 
 
 ## RESULT
